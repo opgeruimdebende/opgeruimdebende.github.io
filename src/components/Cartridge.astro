@@ -17,7 +17,7 @@ const links = [...(posts ? [{ label: 'Posts', href: gameUrl(id) }] : []), ...(ga
       </div>
     </div>
     <div class="meta">
-      <p class="label">{game.play ? `Build · ${game.state}` : game.state}</p>
+      <p class="label">{game.state}</p>
       <h3>{game.name}</h3>
       <p>{game.line}</p>
     </div>

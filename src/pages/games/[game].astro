@@ -1,5 +1,5 @@
 ---
-// A game's page, built like a tag page: its stage, its name and line, its own links, then every entry about it.
+// A game's page, built like a tag page: up to the devlog, its name, line and own links, then every entry about it; its stage sits in the status bar.
 import Base from '../../layouts/Base.astro';
 import Window from '../../components/Window.astro';
 import EntryList from '../../components/EntryList.astro';
@@ -14,8 +14,8 @@ const entries = (await allEntries()).filter((e) => e.data.game === id);
 const links = [...(game.play ? [{ label: 'Play', href: game.play }] : []), ...(game.links ?? [])];
 ---
 <Base title={game.name} description={game.line} current="devlog">
-  <Window name={id} front status={`${entries.length} ${entries.length === 1 ? 'entry' : 'entries'}, newest first`}>
-    <p class="label"><a href="/play/">Game</a> · {game.state}</p>
+  <Window name={id} front status={`${entries.length} ${entries.length === 1 ? 'entry' : 'entries'}, newest first`} statusEnd={game.state}>
+    <p class="label"><a href="/devlog/">Devlog</a></p>
     <h1 class="section-title" style="margin-top:var(--space-2)">{game.name}</h1>
     <p class="lede">{game.line}</p>
     {links.length > 0 && <p style="margin:0 0 var(--space-5)">{links.map((l, i) => <>{i > 0 && ' · '}<a href={l.href}>{l.label}</a></>)}</p>}
