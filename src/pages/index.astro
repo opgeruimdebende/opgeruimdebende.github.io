@@ -22,9 +22,8 @@ const latest = entries.filter((e) => e.data.kind === 'devlog').slice(0, 5);
     </Window>
     <Window name="play" heading>
       <div class="cartridges">
-        {Object.values(gameList).map((g) => <Cartridge game={g} />)}
+        {Object.entries(gameList).map(([id, g]) => <Cartridge id={id} game={g} />)}
       </div>
-      <p class="more"><a href="https://klaar.games/changelog/">Klaar! changelog</a><br /><a href="https://klaar.games/en/press/">Klaar! press kit</a></p>
     </Window>
   </div>
 </Base>

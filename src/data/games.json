@@ -6,6 +6,16 @@
     "shelf": "oranje",
     "play": "https://klaar.games/",
     "label": "/labels/klaar.png",
-    "labelAlt": "The Klaar! key art: the wordmark on a board of numbers"
+    "labelAlt": "The Klaar! key art: the wordmark on a board of numbers",
+    "links": [
+      {
+        "label": "Changelog",
+        "href": "https://klaar.games/changelog/"
+      },
+      {
+        "label": "Press kit",
+        "href": "https://klaar.games/en/press/"
+      }
+    ]
   }
 }

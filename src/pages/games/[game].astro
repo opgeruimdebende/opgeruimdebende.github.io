@@ -1,0 +1,24 @@
+---
+// A game's page: its cartridge, then every entry about it, newest first.
+import Base from '../../layouts/Base.astro';
+import Window from '../../components/Window.astro';
+import Cartridge from '../../components/Cartridge.astro';
+import EntryList from '../../components/EntryList.astro';
+import { allEntries, gameList } from '../../lib/entries';
+
+export function getStaticPaths() {
+  return Object.keys(gameList).map((game) => ({ params: { game } }));
+}
+const { game: id } = Astro.params;
+const game = gameList[id];
+const entries = (await allEntries()).filter((e) => e.data.game === id);
+---
+<Base title={game.name} description={game.line} current="devlog">
+  <Window name={id} front>
+    <h1 class="sr-only">{game.name}</h1>
+    <div class="cartridges"><Cartridge id={id} game={game} posts={false} /></div>
+  </Window>
+  <Window name="posts.txt" heading status={`${entries.length} ${entries.length === 1 ? 'post' : 'posts'}, newest first`}>
+    <EntryList entries={entries} />
+  </Window>
+</Base>

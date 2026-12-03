@@ -3,7 +3,9 @@ import tags from '../data/tags.json';
 import games from '../data/games.json';
 
 export type Entry = CollectionEntry<'entries'>;
-export type Game = { name: string; line: string; state: string; shelf: string; play: string; label?: string; labelAlt?: string };
+export type Game = { name: string; line: string; state: string; shelf: string; play?: string; label?: string; labelAlt?: string; links?: { label: string; href: string }[] };
+/** A game's own page: its cartridge and every entry about it. */
+export const gameUrl = (id: string) => `/games/${id}/`;
 export const kinds = { devlog: 'Devlog', note: 'Note', build: 'Build', statement: 'Statement' } as const;
 export const tagList = tags as Record<string, { label: string; about: string }>;
 export const gameList = games as Record<string, Game>;

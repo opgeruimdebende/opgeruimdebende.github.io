@@ -2,7 +2,7 @@
 import { render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import Window from '../../components/Window.astro';
-import { allEntries, entryUrl, fmtDate, kinds, gameList, tagLabel, isoDate } from '../../lib/entries';
+import { allEntries, entryUrl, fmtDate, kinds, gameList, gameUrl, tagLabel, isoDate } from '../../lib/entries';
 
 export async function getStaticPaths() {
   const entries = await allEntries();
@@ -16,7 +16,7 @@ const file = `${d.kind}.txt`;
 ---
 <Base title={d.title} description={d.summary} current={d.kind === 'devlog' ? 'devlog' : undefined}>
   <Window name={file} tag="article" front status={game ? `${game.name} · ${fmtDate(d.date)}` : fmtDate(d.date)} statusEnd="For the love of play">
-    <p class="label"><time datetime={isoDate(d.date)}>{fmtDate(d.date)}</time> · {kinds[d.kind]}{game && <> · <a href={game.play}>{game.name}</a></>}{d.status === 'working' && <> · work in progress</>}</p>
+    <p class="label"><time datetime={isoDate(d.date)}>{fmtDate(d.date)}</time> · {kinds[d.kind]}{game && <> · <a href={gameUrl(d.game!)}>{game.name}</a></>}{d.status === 'working' && <> · work in progress</>}</p>
     <h1 class="page-title">{d.title}</h1>
     <p class="lede">{d.summary}</p>
     {d.href && <p><a class="button primary" href={d.href}>Play</a></p>}

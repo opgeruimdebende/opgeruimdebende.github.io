@@ -13,7 +13,7 @@ Hi, I'm luimin. I'm a game designer from Bron van Doen, a social design studio i
 
 Our first game in active development is Klaar! It's a number puzzle where you make the sum, calm at one end and fast at the other. It will come out first as a free web game, and explore how people can have fun, together, with just adding numbers.
 
-I direct and design the projects, do creative writing, and also create art, sound, and music. We mostly use Claude for coding, simulating prototypes and testing builds. We are curious about what is uniquely possible when you build and refine games this way.
+When I make games, I do the design, code, art, music and words. For the code, I mostly work with Claude, which also helps me simulate prototypes and test builds. We are curious about what is uniquely possible when you build and refine games this way.
 
 This devlog is where I'll share quick thoughts along the way: nothing too ambitious, just small insights and pictures from behind the scenes.
 

@@ -11,7 +11,7 @@ The look comes from the design system "Opgeruimde Bende" (a Claude design system
 | An entry (devlog, note, build, statement) | `src/content/entries/<id>/index.md`, images beside it | `/entries/<id>/` |
 | A small interactive embed for an entry | `public/entries/<id>/<name>.html` | `/entries/<id>/<name>.html` |
 | A game's changelog (not Klaar!: it is at klaar.games/changelog/) | `src/content/changelogs/<game>.md` | `/changelog/<game>/` |
-| A game (name, line, shelf, label) | `src/data/games.json` | the cartridges on `/` and `/play/` |
+| A game (name, line, state, shelf, label, links) | `src/data/games.json` | the cartridges on `/` and `/play/`, and its page `/games/<game>/` |
 | A cartridge label (the game's own art, 288×240) | `public/labels/<game>.png` | |
 | A game's web build | `public/play/<game>/` | `/play/<game>/` |
 | Tags | `src/data/tags.json` (a tag must be listed before an entry uses it) | `/tags/<tag>/` |
@@ -36,7 +36,9 @@ Checked by `src/content.config.ts`; the build stops on a mistake.
 
 **Update a changelog**: edit `src/content/changelogs/<game>.md`, newest day on top, and set `date` to the day of the newest change.
 
-**Add a game**: an entry in `src/data/games.json` with a free shelf colour (`oranje`, `navy`, `maroon`, `polder`), its label art in `public/labels/`, and its build in `public/play/<game>/` (pushed by the owner). Unannounced games never get a cartridge.
+**Take a game public** (only on the owner's word; unannounced games never get a cartridge): an entry in `src/data/games.json` with a free shelf colour (`oranje`, `navy`, `maroon`, `polder`), its label art in `public/labels/`, and a first post that says what it is and what stage it is at. `state` is the stage: `In research`, then `Prototype`, then `Out now`. `play` (its address) only once there is something to play: without it the cartridge opens the game's page. `links` lists the game's own places (a changelog, a press kit) under its cartridge. The game's page `/games/<game>/` lists every entry with that `game` by itself.
+
+**Posts and games**: a post about one game carries `game`; a post about the practice carries none. Tags are themes across games (sound, feel, practice); a new tag only when a second post needs it. A post is written from wherever the work is (this project or the game's own); two conversations never write here at the same time.
 
 ## Build and check
 
