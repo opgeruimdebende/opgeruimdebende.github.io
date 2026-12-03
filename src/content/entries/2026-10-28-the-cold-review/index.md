@@ -1,6 +1,7 @@
 ---
 title: The cold review
 date: 2026-10-28
+updated: 2026-12-03
 time: "00:53"
 summary: A fresh Claude agent read all of Klaar!'s code and asked what could be simpler. The aftermath was larger than I expected.
 kind: devlog
@@ -27,6 +28,6 @@ The biggest job was the menus. All sixteen cards, Pause, Settings, About, Stats 
 
 Then there was the issue of entering a board code on the phone. The entire experience was broken: touching the field made the sheet jump down and back up, and a long press never offered Paste. After a few failed attempts, I decided to simply follow the rules of a person's device. Entering a code on the phone now happens in the browser's own text box. It looks plainer, but it works like on any website, and more than a hundred lines of code that fought the keyboard are gone.
 
-This entire process was longer and more intensive than I thought it would be, and up to now it was the most difficult stretch of development. The cold review would not have been possible without working with AI. Frankly, I don't have the expertise to conduct a cold review, and even if I did, I would not have had the time to do the review, fix the bugs and playtest on top of it. Claude did the reviewing and checking, Cursor built each step, and I mostly observed and judged, as well as test things on an actual device.
+This entire process was longer and more intensive than I thought it would be, and up to now it was the most difficult stretch of development. Claude did the reviewing and checking, Cursor built each step, and I observed and judged, as well as tested things on an actual device.
 
-Most of these improvements will go unnoticed by players, which was sort of the point. For me it showed how much AI can do to refine a coding project, and that a solo developer like me could not have done this work on my own.
+Most of these improvements will go unnoticed by players, which was sort of the point. For me it showed how much a cold review can do to refine a coding project.

@@ -2,10 +2,10 @@
   "klaar": {
     "name": "Klaar!",
     "line": "A free number puzzle about the fun of adding.",
-    "state": "Dev preview",
+    "state": "Out now",
     "shelf": "oranje",
     "play": "https://klaar.games/",
     "label": "/labels/klaar.png",
-    "labelAlt": "A Klaar! board in play"
+    "labelAlt": "The Klaar! key art: the wordmark on a board of numbers"
   }
 }

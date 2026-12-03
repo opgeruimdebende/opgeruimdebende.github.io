@@ -1,6 +1,7 @@
 ---
 title: Even a right move felt wrong
 date: 2026-11-13
+updated: 2026-12-03
 summary: A friend's honest comment sent Klaar!'s music back to the workbench for two days.
 kind: devlog
 game: klaar
@@ -11,7 +12,7 @@ When friends started playing the early build, the music kicking in was one of th
 
 I never planned for Klaar! to be this musical. But I'm a musician, and once the novelty of "it works!" wore off, I could hear things to improve. I no longer see the music as secondary to the puzzle. It's what completes the experience. So I moved it up the list before the December launch and spent two days listening, reconstructing, and listening again.
 
-That came to 36 listening rounds. Claude played my own games through the new rules, I listened and analyzed what I heard, and that went into the next round. We tried giving every game a recurring theme; it didn't work, so it went. Most rounds ended with something taken out. The rule I kept coming back to: if something new comes in, something old has to go.
+That came to 36 listening rounds. I had Claude play my own games through the new rules, listened and analyzed what I heard, and that went into the next round. We tried giving every game a recurring theme; it didn't work, so it went. Most rounds ended with something taken out. The rule I kept coming back to: if something new comes in, something old has to go.
 
 Two things changed that you'll hear. The mallet is softer, a felt head instead of a hard one. In a blind test I heard the felt one as the clearer strike every time. And the music now has two homes, a bright one and a shaded one. When you've spent some time pondering over a board and finally find the move, that clear turns the music to its other home. Klaar! acknowledges your breakthrough: the music's biggest change lands on the most satisfying moment of play.
 

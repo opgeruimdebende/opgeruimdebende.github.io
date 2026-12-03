@@ -1,6 +1,7 @@
 ---
 title: Seven shades of dark
 date: 2026-10-29
+updated: 2026-12-03
 summary: Attempting to fix banding in the game's background.
 kind: devlog
 game: klaar
@@ -18,7 +19,7 @@ When a menu opens, a dark layer fades in over the page to push it back. Under th
 
 ![The dark background with its contrast boosted fifteen times, in five versions: today, today with a menu open, dithered page only, dithered page and dimming, and flat. Only the last two stay smooth, and only flat has nothing to maintain.](./five-ways-under-the-menu.png)
 
-Claude simulated different ways to gradient or dither the background. We decided to keep it flat and clean. The lazy gradient wasn't helping the polish of the game, and simply removing it reduced code instead of adding more.
+I had Claude simulate different ways to gradient or dither the background. We decided to keep it flat and clean. The lazy gradient wasn't helping the polish of the game, and simply removing it reduced code instead of adding more.
 
 This meant going back over the fixes we made while we were looking in the wrong place. The first one was right and stays. The second added a fade and an extra switch to cover up the card's own fade, when the simpler move was to stop fading the card. The third did stop fading the card, but it blamed the card for the moving lines and kept the one fade that made the stripes jump. It also gave desktop menus their own speed and easing, different from the phone, for a reason that no longer exists. We decided to undo that now, so that the dark layer appears at once, as on the phone, and both move the same way again.
 

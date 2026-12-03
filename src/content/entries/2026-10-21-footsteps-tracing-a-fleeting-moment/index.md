@@ -1,6 +1,7 @@
 ---
 title: Footsteps tracing a fleeting moment
 date: 2026-10-21
+updated: 2026-12-03
 time: "14:58"
 summary: Every cleared token now leaves a faint footprint on the board.
 kind: devlog
@@ -18,4 +19,4 @@ In Hap the shade follows the clock instead. Clear quickly and your traces will b
 
 ![Two Klaar! boards side by side. Left: a Wa board in Platinum, 34 clears in. Right: a Hap board in burgundy, 8 seconds left. The cleared spaces hold faint footprints.](./platinum-wa-and-burgundy-hap.png)
 
-On the dev side, I got the colour order wrong at first. Something felt off in the first version, and I wondered if light and dark skins needed different rules. They don't. Claude measured the values and both skins did exactly the same thing. Right now, the first footprint sits closest to the board colour and the last one stands out most, gradually building up as you play.
+On the dev side, I got the colour order wrong at first. Something felt off in the first version, and I wondered if light and dark skins needed different rules. They don't. I had Claude measure the values, and both skins did exactly the same thing. Right now, the first footprint sits closest to the board colour and the last one stands out most, gradually building up as you play.

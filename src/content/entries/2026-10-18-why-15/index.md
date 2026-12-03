@@ -1,6 +1,7 @@
 ---
 title: Why 15?
 date: 2026-10-18
+updated: 2026-12-03
 time: "14:41"
 summary: Target 10 turned out to be the odd one out, so Klaar! targets 15.
 kind: devlog
@@ -16,6 +17,6 @@ Then it clicked. A lot of the tweaks and hacks were a symptom of target 10 itsel
 
 20 is a special case too, from the other end. A 1 can't even sit in a group of three there, it needs four balls or more.
 
-So which target is the normal one? Two balls add up to 10 on average, three to 15, four to 20. At 15 the big digits, 6 to 9, still pair up, and the small ones need friends. Claude measured how much of a generated board you can clear with pairs only: 49% at 10, 28% at 15, nothing at 20. 15 sits in the middle. Pairs help, but they don't solve the board.
+So which target is the normal one? Two balls add up to 10 on average, three to 15, four to 20. At 15 the big digits, 6 to 9, still pair up, and the small ones need friends. I had Claude measure how much of a generated board you can clear with pairs only: 49% at 10, 28% at 15, nothing at 20. 15 sits in the middle. Pairs help, but they don't solve the board.
 
 So Klaar! now starts on target 15, on the middle-sized board. 10 stays as the familiar one and 20 as the special one. Whether 15 is the standard target for Klaar!, we will see through playtesting.
