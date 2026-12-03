@@ -1,8 +1,7 @@
 ---
-// A game's page: its cartridge, then every entry about it, newest first.
+// A game's page, built like a tag page: its stage, its name and line, its own links, then every entry about it.
 import Base from '../../layouts/Base.astro';
 import Window from '../../components/Window.astro';
-import Cartridge from '../../components/Cartridge.astro';
 import EntryList from '../../components/EntryList.astro';
 import { allEntries, gameList } from '../../lib/entries';
 
@@ -12,13 +11,14 @@ export function getStaticPaths() {
 const { game: id } = Astro.params;
 const game = gameList[id];
 const entries = (await allEntries()).filter((e) => e.data.game === id);
+const links = [...(game.play ? [{ label: 'Play', href: game.play }] : []), ...(game.links ?? [])];
 ---
 <Base title={game.name} description={game.line} current="devlog">
-  <Window name={id} front>
-    <h1 class="sr-only">{game.name}</h1>
-    <div class="cartridges"><Cartridge id={id} game={game} posts={false} /></div>
-  </Window>
-  <Window name="posts.txt" heading status={`${entries.length} ${entries.length === 1 ? 'post' : 'posts'}, newest first`}>
+  <Window name={id} front status={`${entries.length} ${entries.length === 1 ? 'entry' : 'entries'}, newest first`}>
+    <p class="label"><a href="/play/">Game</a> · {game.state}</p>
+    <h1 class="section-title" style="margin-top:var(--space-2)">{game.name}</h1>
+    <p class="lede">{game.line}</p>
+    {links.length > 0 && <p style="margin:0 0 var(--space-5)">{links.map((l, i) => <>{i > 0 && ' · '}<a href={l.href}>{l.label}</a></>)}</p>}
     <EntryList entries={entries} />
   </Window>
 </Base>
