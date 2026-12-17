@@ -1,7 +1,7 @@
 ---
 title: Putting the shop in order
 date: 2026-12-17
-summary: Nobody had bought anything yet, and I still stopped everything for two days to change how Klaar! asks for support.
+summary: I stopped everything else for two days to change how Klaar! asks for support.
 kind: devlog
 game: klaar
 tags: [practice]
